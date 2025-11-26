@@ -28,7 +28,7 @@
 .playButton {
   background: transparent;
   border: none;
-  color: #4a90e2;
+  color: gray;
   cursor: pointer;
   padding: 8px;
   display: flex;

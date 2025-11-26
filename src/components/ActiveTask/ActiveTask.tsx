@@ -33,9 +33,6 @@ export const ActiveTask = () => {
 
   return (
     <div className={styles.container}>
-      <div className={styles.header}>
-        <span className={styles.label}>Выполняемые задачи</span>
-      </div>
       <div className={styles.content}>
         <div className={styles.taskInfo}>
           <h3 className={styles.taskName}>{activeTask.name}</h3>

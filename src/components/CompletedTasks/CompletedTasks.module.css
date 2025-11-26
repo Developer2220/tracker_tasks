@@ -1,18 +1,17 @@
 .container {
-  background: #1a1a1a;
   border-radius: 12px;
-  padding: 20px;
 }
 
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: gray 1px solid;
 }
 
 .title {
-  color: #fff;
+  color: gray;
   font-size: 18px;
   font-weight: 600;
   margin: 0;
@@ -33,14 +32,15 @@
 .addButton {
   background: transparent;
   border: 1px solid #333;
-  border-radius: 6px;
-  color: #fff;
+  border-radius: 50%;
+  color: gray;
   cursor: pointer;
-  padding: 6px;
+  padding: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
   transition: all 0.2s;
+  margin-left: 10px;
 }
 
 .addButton:hover {
@@ -55,8 +55,7 @@
 .empty {
   color: #666;
   font-size: 14px;
-  text-align: center;
-  padding: 40px 20px;
+  padding-top: 20px;
 }
 
 .taskList {
@@ -100,4 +99,8 @@
   font-size: 14px;
   font-weight: 500;
   white-space: nowrap;
+}
+
+.headerLeft {
+  display: flex;
 }

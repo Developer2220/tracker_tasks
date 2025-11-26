@@ -13,10 +13,9 @@ export const CompletedTasks = () => {
   return (
     <div className={styles.container}>
       <div className={styles.header}>
+        <div className={styles.headerLeft}>
         <h2 className={styles.title}>Выполненные задачи</h2>
-        <div className={styles.headerRight}>
-          <span className={styles.totalTime}>{formatDurationShort(totalDuration)}</span>
-          <button onClick={() => setIsModalOpen(true)} className={styles.addButton}>
+        <button onClick={() => setIsModalOpen(true)} className={styles.addButton}>
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
               <path
                 d="M10 5V15M5 10H15"
@@ -27,15 +26,18 @@ export const CompletedTasks = () => {
             </svg>
           </button>
         </div>
+        <div className={styles.headerRight}>
+          <span className={styles.totalTime}>{formatDurationShort(totalDuration)}</span>
+          
+        </div>
       </div>
 
       {completedTasks.length === 0 ? (
         <div className={styles.empty}>Выполненных задач пока нет</div>
       ) : (
         <div className={styles.taskList}>
-          {completedTasks.map((task, index) => (
+          {completedTasks.map((task) => (
             <div key={task.id}>
-              {index > 0 && <div className={styles.divider} />}
               <div className={styles.taskItem}>
                 <div className={styles.taskInfo}>
                   <div className={styles.taskName}>{task.name}</div>
@@ -46,6 +48,7 @@ export const CompletedTasks = () => {
                 </div>
                 <div className={styles.taskDuration}>{formatDurationShort(task.duration)}</div>
               </div>
+              <div className={styles.divider} />
             </div>
           ))}
         </div>

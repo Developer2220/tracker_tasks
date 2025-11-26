@@ -1,7 +1,5 @@
 .container {
-  background: #1a1a1a;
   border-radius: 12px;
-  padding: 16px;
   margin-bottom: 24px;
 }
 
@@ -49,10 +47,10 @@
 .stopButton {
   background: transparent;
   border: 1px solid #333;
-  border-radius: 6px;
-  color: #fff;
+  border-radius: 50%;
+  color: gray;
   cursor: pointer;
-  padding: 8px;
+  padding: 3px;
   display: flex;
   align-items: center;
   justify-content: center;
