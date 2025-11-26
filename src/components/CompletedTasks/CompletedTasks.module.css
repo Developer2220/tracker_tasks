@@ -1,0 +1,103 @@
+.container {
+  background: #1a1a1a;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.title {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.totalTime {
+  color: #4a90e2;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.addButton {
+  background: transparent;
+  border: 1px solid #333;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.addButton:hover {
+  background: #333;
+  border-color: #444;
+}
+
+.addButton:active {
+  transform: scale(0.95);
+}
+
+.empty {
+  color: #666;
+  font-size: 14px;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.taskList {
+  display: flex;
+  flex-direction: column;
+}
+
+.divider {
+  height: 1px;
+  background: #333;
+  margin: 12px 0;
+}
+
+.taskItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 8px 0;
+}
+
+.taskInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.taskName {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+}
+
+.taskTime {
+  color: #888;
+  font-size: 13px;
+}
+
+.taskDuration {
+  color: #4a90e2;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
